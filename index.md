@@ -1,3 +1,7 @@
+---
+layout: default
+title: Home
+---
 
 # Hello, I'm Aatira!
 
