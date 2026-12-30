@@ -1,9 +1,4 @@
 
----
-layout: default
-title: Home
----
-
 # Hello, I'm Aatira!
 
 I'm interested in mathematics, competitive programming, algorithms and learning new things.
