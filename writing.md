@@ -4,8 +4,6 @@ title: Writing
 permalink: /writing/
 ---
 
-# Writing
-
 A collection of questions I've explored and things I've learnt along the way.
 
 ## Mathematics
