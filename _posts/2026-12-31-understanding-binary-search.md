@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Understanding Binary Search"
-date: 2027-01-01
+date: 2026-12-31
 categories: [computer-science, algorithms]
 ---
 
