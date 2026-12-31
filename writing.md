@@ -6,14 +6,9 @@ permalink: /writing/
 
 A collection of questions I've explored and things I've learnt along the way.
 
-## Mathematics
+{% for post in site.posts %}
+## [{{ post.title }}]({{ post.url | relative_url }})
 
-More articles coming soon!
+{{ post.excerpt }}
 
-## Computer Science
-
-More articles coming soon!
-
-## Other Explorations
-
-More articles coming soon!
+{% endfor %}
