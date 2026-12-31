@@ -7,3 +7,6 @@ theme: minima
 author: Aatira Menon
 
 show_excerpts: true
+
+header_pages:
+  - writing.md
